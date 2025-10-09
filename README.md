@@ -32,6 +32,14 @@ Portal de Diagnóstico em Cardiologia - Sistema de Gestão de Pacientes e Consul
 
 O CardioIA Portal é uma aplicação web responsiva desenvolvida em React + Vite que simula um portal de diagnóstico em cardiologia. A aplicação permite visualização de dados de pacientes, agendamento de consultas e dashboard com métricas básicas.
 
+**Projeto desenvolvido para demonstração acadêmica FIAP - 2025**
+
+## 🎥 Demonstração em Vídeo
+
+[![Demonstração CardioIA Portal](https://img.shields.io/badge/▶️_Assistir_Demonstração-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/SCMEq-yHN_o)
+
+**🔗 Link direto:** https://youtu.be/SCMEq-yHN_o
+
 ### Funcionalidades Principais
 
 - **Sistema de Autenticação**: Login seguro com JWT simulado e proteção de rotas
@@ -126,6 +134,23 @@ cardioia-portal/
 ├── 📘 tsconfig.json                 # Configuração TypeScript
 └── 📖 README.md                     # Documentação do projeto
 ```
+
+## 🎬 Vídeo Demonstrativo
+
+Para uma visão completa das funcionalidades do sistema, assista ao vídeo demonstrativo:
+
+**🎥 [Demonstração Completa do CardioIA Portal](https://youtu.be/SCMEq-yHN_o)**
+
+O vídeo apresenta:
+
+- 🔐 Sistema de autenticação
+- 📊 Dashboard com métricas em tempo real
+- 👥 CRUD completo de pacientes
+- 📋 DataTable avançada com filtros
+- 📅 Sistema de agendamento de consultas
+- 📱 Interface responsiva
+- 🛡️ Tratamento de erros
+- ⚡ Otimizações de performance
 
 ## 🔧 Como executar o código
 
