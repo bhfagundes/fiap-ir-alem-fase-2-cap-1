@@ -11,14 +11,41 @@ export interface Address {
   };
 }
 
+export interface MedicalCondition {
+  id: string;
+  name: string;
+  diagnosedDate: string;
+  severity: 'low' | 'medium' | 'high';
+  status: 'active' | 'resolved' | 'monitoring';
+  notes?: string;
+}
+
+export interface EmergencyContact {
+  name: string;
+  relationship: string;
+  phone: string;
+  email?: string;
+}
+
 export interface Patient {
   id: number;
   name: string;
   email: string;
   phone: string;
   age: number;
+  dateOfBirth: string;
+  gender: 'male' | 'female' | 'other';
+  bloodType: 'A+' | 'A-' | 'B+' | 'B-' | 'AB+' | 'AB-' | 'O+' | 'O-';
   address: Address;
-  medicalHistory?: string[];
+  medicalHistory: MedicalCondition[];
+  emergencyContact: EmergencyContact;
+  allergies: string[];
+  medications: string[];
+  insuranceNumber?: string;
+  lastVisit?: string;
+  nextAppointment?: string;
+  riskLevel: 'low' | 'medium' | 'high';
+  avatar?: string;
 }
 
 // Patient state management types
