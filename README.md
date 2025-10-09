@@ -34,11 +34,14 @@ O CardioIA Portal é uma aplicação web responsiva desenvolvida em React + Vite
 
 **Projeto desenvolvido para demonstração acadêmica FIAP - 2025**
 
-## 🎥 Demonstração em Vídeo
+## 🎥 Demonstrações em Vídeo
 
-[![Demonstração CardioIA Portal](https://img.shields.io/badge/▶️_Assistir_Demonstração-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/SCMEq-yHN_o)
 
-**🔗 Link direto:** https://youtu.be/SCMEq-yHN_o
+### 📹 Vídeo  - Funcionalidades
+
+[![Funcionalidades Avançadas](https://img.shields.io/badge/▶️_Assistir_Funcionalidades_Avançadas-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/FjRite86U_o)
+
+**🔗 Link direto:** https://youtu.be/FjRite86U_o
 
 ### Funcionalidades Principais
 
@@ -135,22 +138,31 @@ cardioia-portal/
 └── 📖 README.md                     # Documentação do projeto
 ```
 
-## 🎬 Vídeo Demonstrativo
+## 🎬 Vídeos Demonstrativos
 
-Para uma visão completa das funcionalidades do sistema, assista ao vídeo demonstrativo:
+Para uma visão completa das funcionalidades do sistema, assista aos vídeos demonstrativos:
 
-**🎥 [Demonstração Completa do CardioIA Portal](https://youtu.be/SCMEq-yHN_o)**
+### 🎥 Vídeo 1: [Demonstração Completa do CardioIA Portal](https://youtu.be/SCMEq-yHN_o)
 
-O vídeo apresenta:
+**Apresenta:**
 
 - 🔐 Sistema de autenticação
 - 📊 Dashboard com métricas em tempo real
-- 👥 CRUD completo de pacientes
-- 📋 DataTable avançada com filtros
-- 📅 Sistema de agendamento de consultas
-- 📱 Interface responsiva
-- 🛡️ Tratamento de erros
+- � Gestãmo básica de pacientes
+- � Sishtema de agendamento de consultas
+- � CInterface responsiva
+
+### 🎥 Vídeo 2: [Funcionalidades Avançadas](https://youtu.be/FjRite86U_o)
+
+**Apresenta:**
+
+- � CRUD coempleto de pacientes
+- 📋 DataTable avançada com filtros e paginação
+- 📊 Dashboard de estatísticas detalhadas
+- 🔍 Sistema de busca inteligente
+- 🛡️ Tratamento de erros com Error Boundaries
 - ⚡ Otimizações de performance
+- 📝 Formulários com validação em tempo real
 
 ## 🔧 Como executar o código
 
