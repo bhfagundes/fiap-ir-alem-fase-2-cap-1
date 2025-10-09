@@ -1,0 +1,188 @@
+.patientStats {
+  margin-bottom: var(--spacing-xl);
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: var(--spacing-lg);
+  margin-bottom: var(--spacing-xl);
+}
+
+.detailedStats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: var(--spacing-lg);
+}
+
+.statCard {
+  background: var(--color-white);
+  border-radius: var(--border-radius-lg);
+  padding: var(--spacing-lg);
+  border: 1px solid var(--color-gray-200);
+  box-shadow: var(--shadow-sm);
+}
+
+.statTitle {
+  margin: 0 0 var(--spacing-md) 0;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--color-gray-900);
+  padding-bottom: var(--spacing-sm);
+  border-bottom: 2px solid var(--color-primary);
+}
+
+.statItems {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+.statItem {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-sm);
+  border-radius: var(--border-radius-md);
+  transition: background-color 0.2s ease;
+}
+
+.statItem:hover {
+  background: var(--color-gray-50);
+}
+
+.statIcon {
+  font-size: 1.25rem;
+  width: 2rem;
+  text-align: center;
+}
+
+.statLabel {
+  flex: 1;
+  font-size: 0.875rem;
+  color: var(--color-gray-700);
+  font-weight: 500;
+}
+
+.statValue {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--color-gray-900);
+  min-width: 2rem;
+  text-align: right;
+}
+
+.statPercentage {
+  font-size: 0.75rem;
+  color: var(--color-gray-500);
+  min-width: 3rem;
+  text-align: right;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .statsGrid {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-md);
+  }
+  
+  .detailedStats {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-md);
+  }
+  
+  .statCard {
+    padding: var(--spacing-md);
+  }
+  
+  .statItem {
+    padding: var(--spacing-xs);
+  }
+  
+  .statIcon {
+    font-size: 1rem;
+    width: 1.5rem;
+  }
+  
+  .statLabel {
+    font-size: 0.8rem;
+  }
+  
+  .statValue {
+    font-size: 0.875rem;
+  }
+  
+  .statPercentage {
+    font-size: 0.7rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .statsGrid {
+    margin-bottom: var(--spacing-lg);
+  }
+  
+  .statItem {
+    flex-wrap: wrap;
+    gap: var(--spacing-xs);
+  }
+  
+  .statLabel {
+    flex-basis: 100%;
+    margin-bottom: var(--spacing-xs);
+  }
+  
+  .statValue,
+  .statPercentage {
+    min-width: auto;
+  }
+}
+
+/* Loading States */
+.statCard.loading {
+  opacity: 0.6;
+  pointer-events: none;
+}
+
+.statCard.loading .statItem {
+  background: var(--color-gray-100);
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .statItem {
+    transition: none;
+  }
+  
+  .statCard.loading .statItem {
+    animation: none;
+  }
+}
+
+/* Print Styles */
+@media print {
+  .patientStats {
+    break-inside: avoid;
+  }
+  
+  .statsGrid,
+  .detailedStats {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+  }
+  
+  .statCard {
+    box-shadow: none;
+    border: 1px solid #000;
+  }
+}
