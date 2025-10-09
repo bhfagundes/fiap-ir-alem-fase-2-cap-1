@@ -141,22 +141,27 @@ cardioia-portal/
 └── 📖 README.md                     # Documentação do projeto
 ```
 
-## 🎬 Vídeo Demonstrativo
+## 🎬 Vídeos Demonstrativos
 
-Para uma visão completa das funcionalidades do sistema, assista ao vídeo demonstrativo:
+Para uma visão completa das funcionalidades do sistema, assista aos vídeos demonstrativos:
 
-**🎥 [Demonstração Completa do CardioIA Portal](https://youtu.be/SCMEq-yHN_o)**
-
-O vídeo apresenta:
-
+### 🎥 Vídeo 1: [Demonstração Completa do CardioIA Portal](https://youtu.be/SCMEq-yHN_o)
+**Apresenta:**
 - 🔐 Sistema de autenticação
 - 📊 Dashboard com métricas em tempo real
-- 👥 CRUD completo de pacientes
-- 📋 DataTable avançada com filtros
-- 📅 Sistema de agendamento de consultas
-- 📱 Interface responsiva
-- 🛡️ Tratamento de erros
+- � Gestãmo básica de pacientes
+- � Sishtema de agendamento de consultas
+- � CInterface responsiva
+
+### 🎥 Vídeo 2: [Funcionalidades Avançadas](https://youtu.be/FjRite86U_o)
+**Apresenta:**
+- � CRUD coempleto de pacientes
+- 📋 DataTable avançada com filtros e paginação
+- 📊 Dashboard de estatísticas detalhadas
+- 🔍 Sistema de busca inteligente
+- 🛡️ Tratamento de erros com Error Boundaries
 - ⚡ Otimizações de performance
+- 📝 Formulários com validação em tempo real
 
 ## 🔧 Como executar o código
 
