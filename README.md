@@ -34,11 +34,17 @@ O CardioIA Portal é uma aplicação web responsiva desenvolvida em React + Vite
 
 **Projeto desenvolvido para demonstração acadêmica FIAP - 2025**
 
-## 🎥 Demonstração em Vídeo
+## 🎥 Demonstrações em Vídeo
 
-[![Demonstração CardioIA Portal](https://img.shields.io/badge/▶️_Assistir_Demonstração-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/SCMEq-yHN_o)
+### 📹 Vídeo 1 - Demonstração Completa
+[![Demonstração CardioIA Portal](https://img.shields.io/badge/▶️_Assistir_Demonstração_Completa-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/SCMEq-yHN_o)
 
 **🔗 Link direto:** https://youtu.be/SCMEq-yHN_o
+
+### 📹 Vídeo 2 - Funcionalidades Avançadas
+[![Funcionalidades Avançadas](https://img.shields.io/badge/▶️_Assistir_Funcionalidades_Avançadas-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/FjRite86U_o)
+
+**🔗 Link direto:** https://youtu.be/FjRite86U_o
 
 ### Funcionalidades Principais
 
