@@ -52,7 +52,9 @@ export const usePatientsWithCRUD = () => {
 
   // Generate unique ID (in real app, this would come from the backend)
   const generateId = useCallback((): number => {
-    return Math.max(...patientsHook.patients.map(p => p.id), 0) + 1;
+    const existingIds = patientsHook.patients.map(p => p.id);
+    const maxId = existingIds.length > 0 ? Math.max(...existingIds) : 0;
+    return maxId + 1;
   }, [patientsHook.patients]);
 
   // Create patient
@@ -88,10 +90,12 @@ export const usePatientsWithCRUD = () => {
         avatar: undefined, // Could be generated or uploaded
       };
 
-      // In a real app, this would be an API call
-      // For now, we'll simulate by adding to the existing patients array
-      // This is a mock implementation - in reality, the backend would handle this
-      console.log('Creating patient:', newPatient);
+      // Add the new patient to localStorage
+      const currentPatients = patientsHook.patients;
+      const updatedPatients = [...currentPatients, newPatient];
+      
+      // Update localStorage
+      localStorage.setItem('mock_patients', JSON.stringify(updatedPatients));
       
       // Reload patients to get the updated list
       await patientsHook.loadPatients();
@@ -103,7 +107,7 @@ export const usePatientsWithCRUD = () => {
     } finally {
       setIsCreating(false);
     }
-  }, [generateId, calculateAge, patientsHook.loadPatients]);
+  }, [generateId, calculateAge, patientsHook.loadPatients, patientsHook.patients]);
 
   // Update patient
   const updatePatient = useCallback(async (patientId: number, formData: PatientFormData): Promise<Patient> => {
@@ -141,8 +145,14 @@ export const usePatientsWithCRUD = () => {
         })),
       };
 
-      // In a real app, this would be an API call
-      console.log('Updating patient:', updatedPatient);
+      // Update the patient in localStorage
+      const currentPatients = patientsHook.patients;
+      const updatedPatients = currentPatients.map(p => 
+        p.id === patientId ? updatedPatient : p
+      );
+      
+      // Update localStorage
+      localStorage.setItem('mock_patients', JSON.stringify(updatedPatients));
       
       // Reload patients to get the updated list
       await patientsHook.loadPatients();
@@ -169,8 +179,12 @@ export const usePatientsWithCRUD = () => {
         throw new Error('Paciente não encontrado');
       }
 
-      // In a real app, this would be an API call
-      console.log('Deleting patient:', patientId);
+      // Remove the patient from localStorage
+      const currentPatients = patientsHook.patients;
+      const updatedPatients = currentPatients.filter(p => p.id !== patientId);
+      
+      // Update localStorage
+      localStorage.setItem('mock_patients', JSON.stringify(updatedPatients));
       
       // Reload patients to get the updated list
       await patientsHook.loadPatients();

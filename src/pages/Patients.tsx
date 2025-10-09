@@ -104,7 +104,7 @@ export const Patients: React.FC = () => {
       handleCloseModal();
     } catch (error) {
       console.error('Error submitting form:', error);
-      alert('Erro ao salvar paciente. Tente novamente.');
+      alert('Erro ao salvar paciente: ' + (error instanceof Error ? error.message : 'Erro desconhecido'));
     } finally {
       setIsSubmitting(false);
     }
@@ -371,6 +371,8 @@ export const Patients: React.FC = () => {
             >
               ➕ Adicionar
             </button>
+            
+
           </div>
         </div>
       </div>

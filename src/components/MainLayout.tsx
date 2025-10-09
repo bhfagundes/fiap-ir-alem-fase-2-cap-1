@@ -40,6 +40,11 @@ export const MainLayout: React.FC<MainLayoutProps> = ({ children }) => {
           <div className={styles.content}>
             {children}
           </div>
+          <footer className={styles.footer}>
+            <p className={styles.footerText}>
+              © 2025 CardioIA Portal. Desenvolvido para demonstração FIAP.
+            </p>
+          </footer>
         </main>
       </div>
     </div>

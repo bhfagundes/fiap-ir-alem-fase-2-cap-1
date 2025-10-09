@@ -45,7 +45,7 @@ export const AuthLayout: React.FC<AuthLayoutProps> = ({
           
           <div className={styles.footer}>
             <p className={styles.footerText}>
-              © 2024 CardioIA Portal. Desenvolvido para demonstração.
+              © 2025 CardioIA Portal. Desenvolvido para demonstração FIAP.
             </p>
           </div>
         </div>
